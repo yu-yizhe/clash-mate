@@ -11,7 +11,7 @@
 3. 点击「添加当前 Wi-Fi」或「手动添加 Wi-Fi」创建规则。名称区分大小写和空格。
 4. 关闭窗口后，Clash Mate 会在系统托盘继续运行。要退出，请右键点击托盘图标，选择「退出 Clash Mate」。
 
-**从 Clash Guard 升级**时，先从托盘退出旧版，再打开 Clash Mate。新版会载入已有规则、暂停状态和主题。
+**升级时**，请先从系统托盘退出旧版，再打开新版 Clash Mate。新版会载入已有规则、暂停状态和主题。
 
 离开规则指定的 Wi-Fi 后，你可以自行决定是否重新开启代理。
 
@@ -31,7 +31,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Windows\build.ps1
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Windows\build.ps1 -Package
 ```
 
-程序输出至 `dist\ClashMate.exe`，发布包为 `dist\ClashMate-Windows-x64-v1.0.0.zip`。使用 `-OutputDirectory` 可以指定输出目录。程序首次保存规则时，会在当前用户的 `%LOCALAPPDATA%\ClashGuard\settings.json` 中建立配置。
+程序输出至 `dist\ClashMate.exe`，发布包为 `dist\ClashMate-Windows-x64-v1.0.0.zip`。使用 `-OutputDirectory` 可以指定输出目录。配置文件位置和保存方式见 [Windows 工程说明](ARCHITECTURE.md)。
 
 [Windows 工程说明](ARCHITECTURE.md) · [许可证](../LICENSE) · [图标署名](../NOTICE)
 
