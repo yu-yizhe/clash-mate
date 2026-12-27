@@ -31,7 +31,3 @@ https://github.com/user-attachments/assets/2ede59bb-16da-4c20-a39c-4d1cdfbf67b8
 | macOS | [Swift 源码](macOS/) | [macOS 构建说明](macOS/#源码与构建) |
 
 源码采用 MIT 许可证。图标的署名见 [NOTICE](NOTICE)。
-
-## 界面预览
-
-![Clash Mate 浅色、深色与双平台界面预览](assets/Clash-Mate-1080p.gif)
