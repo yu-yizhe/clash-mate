@@ -3,3 +3,30 @@
 *.log
 *.zip
 *.dmg
+
+# Windows build outputs and local IDE state
+/dist/
+/Windows/build/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+
+# Local settings, credentials and temporary files
+/settings.json
+/Windows/settings.json
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+.cache/
+*.tmp
+Thumbs.db
+/outputs/

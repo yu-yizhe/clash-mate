@@ -15,8 +15,24 @@
 
 离开规则指定的 Wi-Fi 后，你可以自行决定是否重新开启代理。
 
-## 源码
+## 源码与构建
 
-Windows v1.0.0 的源码和构建脚本尚未收录到此仓库。发布页的 Source code 压缩包不包含 Windows 工程。
+Windows v1.0.0 源码、图标资源和 `build.ps1` 位于本目录。构建需要 Windows 11 x64 和系统自带的 .NET Framework 4.8 或更高版本。构建脚本使用系统的 C# 编译器和 .NET Framework 程序集。运行及测试代理控制时需要 Clash Verge Rev。
+
+在仓库根目录打开 PowerShell，运行以下命令构建程序。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Windows\build.ps1
+```
+
+需要生成可分发的 ZIP 时，添加 `-Package`。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Windows\build.ps1 -Package
+```
+
+程序输出至 `dist\ClashMate.exe`，发布包为 `dist\ClashMate-Windows-x64-v1.0.0.zip`。使用 `-OutputDirectory` 可以指定输出目录。程序首次保存规则时，会在当前用户的 `%LOCALAPPDATA%\ClashGuard\settings.json` 中建立配置。
+
+[Windows 工程说明](ARCHITECTURE.md) · [许可证](../LICENSE) · [图标署名](../NOTICE)
 
 [返回项目首页](../README.md)
