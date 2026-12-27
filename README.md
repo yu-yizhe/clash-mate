@@ -2,7 +2,7 @@
 
 Clash Mate 支持 Windows 和 macOS。连接指定 Wi-Fi 时，它会尝试关闭 Clash Verge Rev 的「系统代理」开关。Clash Verge Rev 可以继续运行，TUN 设置不受影响。
 
-![Clash Mate 浅色与深色模式及 macOS、Windows 界面演示](assets/Clash-Mate-1080p.gif)
+![Clash Mate 浅色与深色模式及 macOS、Windows 界面演示](assets/demo.webp)
 
 <details>
 <summary>播放完整演示视频（48 秒）</summary>
