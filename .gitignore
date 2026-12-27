@@ -30,3 +30,4 @@ obj/
 *.tmp
 Thumbs.db
 /outputs/
+/macOS/build/

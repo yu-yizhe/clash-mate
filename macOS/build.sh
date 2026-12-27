@@ -5,8 +5,8 @@ bundle="build/Clash Mate.app"
 mkdir -p "$bundle/Contents/MacOS"
 mkdir -p "$bundle/Contents/Resources"
 cp Guard.icns "$bundle/Contents/Resources/Guard.icns"
-cp NOTICE "$bundle/Contents/Resources/NOTICE"
-cp LICENSE "$bundle/Contents/Resources/"
+cp ../NOTICE "$bundle/Contents/Resources/NOTICE"
+cp ../LICENSE "$bundle/Contents/Resources/"
 cp Info.plist "$bundle/Contents/Info.plist"
 compiler_flags=()
 clt_maps=/Library/Developer/CommandLineTools/usr/include/swift

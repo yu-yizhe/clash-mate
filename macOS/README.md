@@ -17,8 +17,20 @@
 
 ## 源码与构建
 
-[Swift 源码](../main.swift) 和构建脚本位于仓库根目录。请在根目录运行以下命令。
+在 Apple 芯片 Mac 上安装 Xcode 或 Command Line Tools，然后从仓库根目录运行以下命令。
 
-安装 Xcode 或 Command Line Tools 后，运行 `bash build.sh` 来构建应用，或运行 `bash package.sh` 来生成发布 ZIP。输出位于 `build/`。
+```bash
+bash macOS/build.sh
+```
+
+需要生成 ZIP 时，运行以下命令。打包脚本会重新编译应用并检查签名。
+
+```bash
+bash macOS/package.sh
+```
+
+应用输出至 `macOS/build/Clash Mate.app`，发布包为 `macOS/build/Clash-Mate-1.0.0-macOS-arm64.zip`。
+
+[macOS 工程说明](ARCHITECTURE.md) · [许可证](../LICENSE) · [图标署名](../NOTICE)
 
 [返回项目首页](../README.md)

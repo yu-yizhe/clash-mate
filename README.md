@@ -24,6 +24,6 @@ Clash Mate 支持 Windows 和 macOS。连接指定 Wi-Fi 时，它会尝试关�
 | 平台 | v1.0.0 源码 | 构建与打包 |
 | --- | --- | --- |
 | Windows | [C# 源码](Windows/) | [Windows 构建说明](Windows/#源码与构建) |
-| macOS | [Swift 源码](main.swift) | [macOS 构建说明](macOS/#源码与构建) |
+| macOS | [Swift 源码](macOS/) | [macOS 构建说明](macOS/#源码与构建) |
 
 源码采用 MIT 许可证。鱼图标的署名见 [NOTICE](NOTICE)。

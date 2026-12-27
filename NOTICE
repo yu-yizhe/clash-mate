@@ -1,6 +1,6 @@
 Clash Mate is an independent utility for Windows and macOS.
 
-The fish artwork in Guard.icns is original artwork by the Clash Guard
+The fish artwork in macOS/Guard.icns is original artwork by the Clash Guard
 author. The MIT license applies to the source code.
 
-Windows/Guard.ico and Windows/Guard.png are derived from Guard.icns.
+Windows/Guard.ico and Windows/Guard.png are derived from macOS/Guard.icns.
