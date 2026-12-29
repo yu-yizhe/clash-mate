@@ -2,9 +2,9 @@
 
 Clash Mate 支持 Windows 和 macOS。连接指定 Wi-Fi 时，它会尝试关闭 Clash Verge Rev 的「系统代理」开关。
 
-https://github.com/user-attachments/assets/c1ec83d2-f7b4-4d4f-87c0-dc69c63e1681
+https://github.com/user-attachments/assets/91f7f913-1d04-41f9-a0da-25b1452f7892
 
-[下载原版演示视频（MP4，48 秒）](https://github.com/yu-yizhe/clash-mate/releases/download/v1.0.0/Clash.Mate.mp4)
+[下载原版演示视频（MP4，45.8 秒）](https://github.com/yu-yizhe/clash-mate/releases/download/v1.0.0/Clash-Mate.mp4)
 
 ## 下载与安装 · v1.0.0
 
